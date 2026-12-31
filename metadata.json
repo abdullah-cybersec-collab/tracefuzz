@@ -1,0 +1,6 @@
+{
+  "name": "TraceFuzz",
+  "description": "Real-time fuzzing telemetry dashboard displaying execution speed, code coverage progression, unique crashes over time, and triaged findings with minimized regression fixture downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
